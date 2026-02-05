@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Hunter x Hunter Status</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: #1a1a2e;
+      color: #eee;
+      min-height: 100vh;
+      padding: 2rem;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    h1 {
+      text-align: center;
+      margin-bottom: 0.5rem;
+      font-size: 2rem;
+    }
+
+    .subtitle {
+      text-align: center;
+      color: #888;
+      margin-bottom: 2rem;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(60px, 1fr));
+      gap: 8px;
+      margin-bottom: 2rem;
+    }
+
+    .chapter {
+      aspect-ratio: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 8px;
+      font-weight: bold;
+      font-size: 1.1rem;
+      cursor: default;
+      transition: transform 0.1s;
+    }
+
+    .chapter:hover {
+      transform: scale(1.1);
+      z-index: 1;
+    }
+
+    .ready { background: #1b5e20; color: #fff; }
+    .dialogue { background: #4caf50; color: #000; }
+    .inked { background: #ff9800; color: #000; }
+    .waiting { background: #d32f2f; color: #fff; }
+
+    .legend {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+      justify-content: center;
+      margin-bottom: 1.5rem;
+      padding: 1rem;
+      background: #252540;
+      border-radius: 8px;
+    }
+
+    .legend-item {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.9rem;
+    }
+
+    .dot {
+      width: 16px;
+      height: 16px;
+      border-radius: 4px;
+    }
+
+    .dot.ready { background: #1b5e20; }
+    .dot.dialogue { background: #4caf50; }
+    .dot.inked { background: #ff9800; }
+    .dot.waiting { background: #d32f2f; }
+
+    .stats {
+      text-align: center;
+      color: #aaa;
+    }
+
+    .stats p { margin-bottom: 0.5rem; }
+    .stats strong { color: #fff; }
+    .total { font-size: 0.85rem; }
+
+    footer {
+      text-align: center;
+      margin-top: 2rem;
+      color: #666;
+      font-size: 0.8rem;
+    }
+
+    footer a {
+      color: #888;
+      text-decoration: none;
+    }
+
+    footer a:hover {
+      color: #aaa;
+      text-decoration: underline;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h1>Hunter × Hunter</h1>
+    <p class="subtitle">Chapter Status Tracker</p>
+
+    <div class="grid">
+  <div class="chapter ready" title="Ready for ShonenJump">
+    <span class="number">411</span>
+  </div>
+  <div class="chapter ready" title="Ready for ShonenJump">
+    <span class="number">412</span>
+  </div>
+  <div class="chapter ready" title="Ready for ShonenJump">
+    <span class="number">413</span>
+  </div>
+  <div class="chapter ready" title="Ready for ShonenJump">
+    <span class="number">414</span>
+  </div>
+  <div class="chapter ready" title="Ready for ShonenJump">
+    <span class="number">415</span>
+  </div>
+  <div class="chapter ready" title="Ready for ShonenJump">
+    <span class="number">416</span>
+  </div>
+  <div class="chapter dialogue" title="Background & dialogue done">
+    <span class="number">417</span>
+  </div>
+  <div class="chapter dialogue" title="Background & dialogue done">
+    <span class="number">418</span>
+  </div>
+  <div class="chapter dialogue" title="Background & dialogue done">
+    <span class="number">419</span>
+  </div>
+  <div class="chapter dialogue" title="Background & dialogue done">
+    <span class="number">420</span>
+  </div>
+  <div class="chapter dialogue" title="Background & dialogue done">
+    <span class="number">421</span>
+  </div>
+  <div class="chapter dialogue" title="Background & dialogue done">
+    <span class="number">422</span>
+  </div>
+  <div class="chapter dialogue" title="Background & dialogue done">
+    <span class="number">423</span>
+  </div>
+  <div class="chapter dialogue" title="Background & dialogue done">
+    <span class="number">424</span>
+  </div>
+  <div class="chapter inked" title="Inked (no BG/dialogue)">
+    <span class="number">425</span>
+  </div>
+  <div class="chapter inked" title="Inked (no BG/dialogue)">
+    <span class="number">426</span>
+  </div>
+  <div class="chapter inked" title="Inked (no BG/dialogue)">
+    <span class="number">427</span>
+  </div>
+  <div class="chapter waiting" title="Waiting for updates">
+    <span class="number">428</span>
+  </div>
+  <div class="chapter waiting" title="Waiting for updates">
+    <span class="number">429</span>
+  </div>
+  <div class="chapter waiting" title="Waiting for updates">
+    <span class="number">430</span>
+  </div>
+</div>
+
+    <div class="legend">
+  <div class="legend-item"><span class="dot ready"></span> Ready for ShonenJump</div>
+  <div class="legend-item"><span class="dot dialogue"></span> Background & dialogue done</div>
+  <div class="legend-item"><span class="dot inked"></span> Inked (no BG/dialogue)</div>
+  <div class="legend-item"><span class="dot waiting"></span> Waiting for updates</div>
+</div>
+
+    <div class="stats">
+  <p><strong>6</strong> ready · <strong>8</strong> dialogue done · <strong>3</strong> inked · <strong>3</strong> waiting</p>
+  <p class="total">Total: 20 chapters tracked</p>
+</div>
+
+    <footer>Based on Togashi's updates · Last updated: February 5, 2026<br>Original idea by <a href="https://reddit.com/u/PhantomFav">u/PhantomFav</a> & <a href="https://reddit.com/u/Baffo5">u/Baffo5</a></footer>
+  </div>
+</body>
+</html>
